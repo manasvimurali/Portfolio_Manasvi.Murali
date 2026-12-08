@@ -1,0 +1,157 @@
+
+/* =========================
+   ABOUT SECTION
+========================= */
+
+.about-section {
+    width: 100%;
+    padding: 40px 7.5%;
+    background-color: #daf1ff;
+}
+
+/* About Heading */
+
+.about-heading {
+    font-family: 'Poppins', sans-serif;
+    font-size: 130px;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: -5px;
+    color: #202440;
+    margin-top: 80px;
+    margin-bottom: 28px;
+    margin-left: 53px;
+}
+
+/* About Content Layout */
+
+.about-content {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 4%;
+}
+
+/* Left Text */
+
+.about-text {
+    flex: 0 0 43%;
+    min-width: 0;
+}
+
+/* KEEPING YOUR ORIGINAL CSS */
+
+.about-text h3 {
+    font-family: 'Lora', serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: #202440;
+    margin-left: 53px;
+    margin-bottom: 5px;
+}
+
+.about-description {
+    font-family: 'Lora', serif;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.45;
+    color: #202440;
+    margin-left: 53px;
+    text-align: justify;
+}
+
+/* Skills Heading */
+
+.skills-heading {
+    margin-top: 32px;
+    margin-bottom: 25px;
+    font-size: 16px;
+    font-weight: 700px;
+}
+
+/* Skill Icons */
+
+/* Skill Icons div */
+
+.skill-icons {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-left: 52px;
+    margin-top: 8px;
+    flex-wrap: wrap;
+}
+
+/* Individual Icons */
+
+.skill-icons img {
+    width: 62px;
+    height: 62px;
+    object-fit: contain;
+    border-radius: 12px;
+}
+
+/* Transparent Background Icons */
+
+.skill-icons .dark-icon {
+    background-color: #000000;
+    padding: 8px;
+    border-radius: 12px;
+}
+
+/* About Image */
+
+.about-image {
+    flex: 0 0 46%;
+    margin-top: -60px;
+}
+
+.about-image img {
+    display: block;
+    width: 30vw;
+    height: 70vh;
+    aspect-ratio: 0.74 / 1;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 30px;
+    box-shadow: 8px 12px 15px rgba(0, 0, 0, 0.3);
+    margin-bottom: 25px;
+}
+
+/* Responsive */
+
+@media (max-width: 650px) {
+
+    .about-section {
+        padding: 30px 6%;
+    }
+
+    .about-heading {
+        font-size: 52px;
+    }
+
+    .about-content {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .about-text {
+        width: 100%;
+        flex: 1;
+    }
+
+    .about-image {
+        width: 100%;
+        max-width: 350px;
+        margin-top: 0;
+    }
+
+    .about-description {
+        font-size: 12px;
+    }
+
+    .skill-icons img {
+        width: 50px;
+        height: 50px;
+    }
+}

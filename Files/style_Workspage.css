@@ -1,0 +1,201 @@
+
+/* =========================
+   WORKS SECTION
+========================= */
+
+.works-section {
+    width: 100%;
+    margin-top: 134px;
+    padding: 0 8%;
+    background-color: #D9F0FF;
+    overflow: hidden;
+}
+
+/* Works Heading */
+.works-heading {
+    font-family: 'Poppins', sans-serif;
+    font-size: 130px;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: -5px;
+    color: #202440;
+    margin-bottom: 40px;
+   
+    
+}
+
+/* Horizontal Scrolling Container */
+.works-container {
+    display: flex;
+    gap: 45px;
+
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+
+    padding: 10px 5px 25px;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+}
+
+/* Scrollbar */
+.works-container::-webkit-scrollbar {
+    height: 7px;
+}
+
+.works-container::-webkit-scrollbar-track {
+    background: #C5E8FA;
+    border-radius: 10px;
+}
+
+.works-container::-webkit-scrollbar-thumb {
+    background: #75C7F8;
+    border-radius: 10px;
+}
+
+/* Individual Work Cards */
+.work-card {
+    position: relative;
+
+    flex: 0 0 405px;
+    flex-shrink: 0;
+    height: 670px;
+
+    display: block;
+    overflow: hidden;
+
+    border-radius: 25px;
+    text-decoration: none;
+    color: #FFFFFF;
+
+    background-color: #AEDCFA;
+
+    box-shadow: 5px 8px 15px rgba(0, 0, 0, 0.25);
+
+    scroll-snap-align: start;
+    transition: transform 0.3s ease;
+}
+
+/* Card Image */
+.work-card img {
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    z-index: 0;
+}
+
+/* Card Number */
+.work-number {
+    position: absolute;
+    top: 22px;
+    left: 24px;
+
+    font-family: 'Poppins', sans-serif;
+    font-size: 55px;
+    font-weight: 600;
+    text-shadow: 2px 5px 5px rgba(0, 0, 0, 0.3);
+
+    color: #fdfdfd;
+    z-index: 2;
+}
+
+/* Description Panel */
+.work-description {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    min-height: 130px;
+
+    padding: 16px 10px 16px 20px;
+
+    background: rgba(25, 26, 30, 0.90);
+    backdrop-filter: blur(5px);
+  
+
+    border-radius: 25px;
+    z-index: 2;
+}
+
+/* Card Title */
+.work-description h3 {
+    font-family: 'Lora', serif;
+    font-size: 20px;
+    font-weight:600;
+
+    color: #F5FAFC;
+    margin-bottom: 10px;
+}
+
+/* Card Description */
+.work-description p {
+    font-family: 'Lora', serif;
+    font-size: 14px;
+    font-weight: 100px;
+    line-height: 1.8;
+
+    color: #F5FAFC;
+}
+
+/* Hover Effect */
+.work-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Responsive Design */
+@media (max-width: 650px) {
+
+    .works-section {
+        margin-top: 100px;
+        padding: 0 6%;
+    }
+
+    .works-heading {
+        font-size: 65px;
+        margin-bottom: 30px;
+    }
+
+    .works-container {
+        gap: 20px;
+    }
+
+    .work-card {
+        flex: 0 0 280px;
+        height: 450px;
+    }
+
+    .work-number {
+        font-size: 45px;
+        top: 15px;
+        left: 18px;
+    }
+
+    .work-description {
+        min-height: 135px;
+        padding: 13px 17px;
+    }
+
+    .work-description h3 {
+        font-size: 18px;
+    }
+
+    .work-description p {
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+  
+    
+
+
+
+    
+}

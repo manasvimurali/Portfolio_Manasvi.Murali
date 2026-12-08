@@ -1,0 +1,614 @@
+
+/* =========================
+   GENERAL SETTINGS
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f7ead8;
+    color: #211c19;
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.page-header {
+    width: 100%;
+    min-height: 168px;
+    background-color: #710707;
+    color: #f7ead8;
+
+    padding: 34px 6%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    position: relative;
+}
+
+.header-small {
+    font-family: 'Poppins', sans-serif;
+    font-size: 10px;
+    font-weight: 400;
+    letter-spacing: 3px;
+
+    margin-bottom: 25px;
+}
+
+.page-header h1 {
+    font-family: 'Lora', serif;
+    font-size: 34px;
+    font-weight: 500;
+}
+
+
+/* HEADER ARROW */
+
+.header-arrow {
+    position: absolute;
+    top: 34px;
+    right: 6%;
+
+    width: 43px;
+    height: 43px;
+
+    background-color: #f7ead8;
+    color: #710707;
+
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 32px;
+    font-weight: 900;
+    line-height: 1;
+
+    text-decoration: none;
+
+    transition: transform 0.3s ease;
+}
+
+.header-arrow:hover {
+    transform: translateX(5px);
+}
+
+/* Make the second page arrow point backwards */
+
+.back-arrow {
+    transform: rotate(180deg);
+}
+
+.back-arrow:hover {
+    transform: rotate(180deg) translateX(5px);
+}
+
+
+
+/* =========================
+   MAIN CONTENT
+========================= */
+
+.main-content {
+    width: 96%;
+    max-width: 1500px;
+    margin: auto;
+
+    padding-top: 38px;
+    padding-bottom: 80px;
+}
+
+/* =========================
+   PROJECT INTRODUCTION
+========================= */
+
+.small-heading {
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 400;
+
+    margin-bottom: 5px;
+}
+
+.project-intro h2 {
+    font-family: 'Lora', serif;
+    font-size: 28px;
+    font-weight: 600;
+
+    color: #710707;
+
+    margin-bottom: 12px;
+}
+
+.description {
+    max-width: 790px;
+
+    font-size: 11px;
+    line-height: 1.7;
+    font-weight: 400;
+}
+
+
+/* =========================
+   SECTION HEADINGS
+========================= */
+
+.section-heading {
+    font-family: 'Poppins', sans-serif;
+
+    font-size: 12px;
+    font-weight: 500;
+
+    letter-spacing: 1.5px;
+
+    margin-top: 42px;
+    margin-bottom: 20px;
+}
+
+.final-heading {
+    margin-top: 115px;
+    margin-bottom: 18px;
+}
+
+
+/* =========================
+   MOODBOARD
+========================= */
+
+
+
+
+.moodboard {
+    width: 100%;
+    max-width: 850px;
+    height: 570px;
+    overflow: visible;
+
+    margin: 0 auto 55px;
+
+    position: relative;
+}
+
+/* ALL MOODBOARD IMAGES */
+
+.mood-image {
+    position: absolute;
+    overflow: hidden;
+}
+
+.mood-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+
+/* IMAGE POSITIONS */
+
+/* Top row */
+
+.mood-1 {
+    left: 3%;
+    top: 10%;
+    width: 23%;
+    height: 43%;
+    z-index: 1;
+}
+
+.mood-2 {
+    left: 24%;
+    top: 0%;
+    width: 23%;
+    height: 48%;
+    z-index: 3;
+}
+
+.mood-3 {
+    left: 46%;
+    top: 7%;
+    width: 25%;
+    height: 43%;
+    z-index: 2;
+}
+
+.mood-4 {
+    left: 70%;
+    top: 13%;
+    width: 25%;
+    height: 39%;
+    z-index: 1;
+}
+
+
+/* Bottom row */
+
+.mood-5 {
+    left: 4%;
+    top: 53%;
+    width: 20%;
+    height: 20;
+    z-index: 3;
+}
+
+.mood-6 {
+    left: 23%;
+    top: 48%;
+    width: 23%;
+    height: 51%;
+    z-index: 4;
+}
+
+.mood-7 {
+    left: 46%;
+    top: 48%;
+    width: 23%;
+    height: 43%;
+    z-index: 3;
+}
+
+.mood-8 {
+    left: 69%;
+    top: 50%;
+    width: 20%;
+    height: 38%;
+    z-index: 6;
+}
+
+
+
+
+/* EXTRA IMAGES */
+
+/* MARIGOLD */
+.mood-9 {
+    left: 84%;
+    top: 50%;
+    width: 30%;
+    height: 30%;
+    z-index: 5;
+}
+
+/* DHOOP */
+.mood-10 {
+    left: 79%;
+    top: 80%;
+    width: 24%;
+    height: 30%;
+    z-index: 5;
+}
+
+/* COLOUR PALETTE */
+
+.colour-palette {
+    position: absolute;
+    right: 2%;
+    top: 15%;
+
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+
+    z-index: 10;
+}
+
+.colour-palette span {
+    display: block;
+    width: 50px;
+    height: 50px;
+
+    border-radius: 50%;
+    border: 1px solid #f7ead8;
+}
+
+.colour-palette span:nth-child(1) {
+    background-color: #4b1b12;
+}
+
+.colour-palette span:nth-child(2) {
+    background-color: #850b0b;
+}
+
+.colour-palette span:nth-child(3) {
+    background-color: #ef9410;
+}
+
+.colour-palette span:nth-child(4) {
+    background-color: #df171d;
+}
+
+
+/* =========================
+   MOODBOARD TEXT LABELS
+========================= */
+
+.mood-label {
+    position: absolute;
+    z-index: 12;
+
+    font-family: 'Poppins', sans-serif;
+    font-size: 10px;
+    font-weight: 500;
+
+    padding: 7px 11px;
+    white-space: nowrap;
+    line-height: 1.4;
+}
+
+/* LOOK INSPO LABEL */
+
+.label-look {
+    left: 14.5%;
+    top: 48%;
+
+    background-color: #21100d;
+    color: #f7ead8;
+}
+
+/* LIGHTING INSPO LABEL */
+
+.label-lighting {
+    left: 63%;
+    top: 47%;
+
+    background-color: #CA764C;
+    color: #3B1307;
+}
+
+/* PROPS LABEL */
+
+.label-props {
+    left: 86%;
+    top: 77%;
+
+    background-color: #21100d;
+    color: #f7ead8;
+}
+
+
+
+/* =========================
+   FINAL OUTCOME GALLERY
+========================= */
+
+.gallery {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    align-items: start;
+}
+
+.gallery-column {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    min-width: 0;
+}
+
+
+
+
+
+
+
+
+/* INDIVIDUAL PHOTO BOXES */
+
+.photo-card {
+    width: 100%;
+    overflow: visible;
+    border-radius: 9px;
+    background-color: transparent;
+
+    box-shadow: 0 0 0 transparent;
+
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+
+
+
+/* HOVER EFFECT ONLY ON FINAL OUTCOME BOXES */
+
+.photo-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow:
+        0px 12px 25px rgba(40, 15, 10, 0.22);
+}
+
+
+/* IMAGE SETTINGS */
+.photo-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+
+    border-radius: 8px;
+
+    transition: transform 0.45s ease;
+}
+
+.photo-card figcaption {
+    font-family: 'Poppins', sans-serif;
+    font-size: 11px;
+    font-weight: 400;
+    color: #51453e;
+
+    padding: 5px 2px 3px;
+    line-height: 1.4;
+}
+
+
+.photo-card:hover img {
+    transform: scale(1.025);
+}
+
+
+/* =========================
+   SCROLL REVEAL
+========================= */
+
+/*
+   Content moves upwards as the user scrolls.
+   There is NO opacity or fading effect.
+
+   Works in modern Chrome and Edge.
+*/
+
+.reveal {
+    animation: scroll-reveal linear both;
+
+    animation-timeline: view();
+
+    animation-range: entry 0% entry 35%;
+}
+
+@keyframes scroll-reveal {
+    from {
+        translate: 0 40px;
+    }
+
+    to {
+        translate: 0 0;
+    }
+}
+
+/* =========================
+   MISCELLANEOUS PAGE
+========================= */
+
+.misc-intro {
+    margin-bottom: 15px;
+}
+
+.misc-gallery {
+    margin-top: 5px;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+    width: 100%;
+
+    padding: 20px 6%;
+
+    font-size: 9px;
+    letter-spacing: 1.5px;
+
+    color: #76685f;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 700px) {
+
+    .page-header {
+        min-height: 145px;
+        padding: 27px 6%;
+    }
+
+    .page-header h1 {
+        font-size: 25px;
+    }
+
+    .header-small {
+        font-size: 14px;
+        margin-bottom: 28px;
+    }
+
+    .header-arrow {
+        width: 36px;
+        height: 36px;
+
+        top: 25px;
+
+        font-size: 27px;
+    }
+
+    .main-content {
+        width: 91%;
+        padding-top: 28px;
+    }
+
+    .project-intro h2 {
+        font-size: 24px;
+    }
+
+    .description {
+        font-size: 10px;
+    }
+
+    .moodboard {
+    grid-template-rows: repeat(8, 7vw);
+}
+
+    .colour-palette {
+        gap: 4px;
+    }
+
+    .colour-palette span {
+        width: 23px;
+        height: 23px;
+    }
+
+    .gallery {
+        gap: 11px;
+    }
+
+    .gallery-column {
+        gap: 20px;
+    }
+
+    .photo-card {
+        border-radius: 6px;
+    }
+
+}
+
+
+/* =========================
+   REDUCED MOTION
+========================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    .reveal {
+        animation: none;
+    }
+
+    .photo-card,
+    .photo-card img,
+    .header-arrow {
+        transition: none;
+    }
+
+}

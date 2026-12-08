@@ -1,0 +1,609 @@
+
+/* =========================
+   GENERAL RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F8EDDC;
+    font-family: 'Poppins', sans-serif;
+    color: #301B1C;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.page-header {
+    background-color: #EF4890;
+    color: white;
+
+    padding: 50px 6%;
+
+    min-height: 182px;
+}
+
+.header-label {
+    font-size: 15px;
+    letter-spacing: 3px;
+    margin-bottom: 28px;
+    font-weight: 400;
+}
+
+.page-header h1 {
+    font-family: 'Lora', serif;
+    font-size: 38px;
+    font-weight: 600;
+}
+
+
+/* =========================
+   MAIN SECTION
+========================= */
+
+.main-section {
+    background-color: #F8EDDC;
+
+    padding: 35px 20px 6% 80px;
+
+    min-height: 100vh;
+}
+
+
+/* =========================
+   PROJECT INTRODUCTION
+========================= */
+
+.project-intro {
+    margin-bottom: 45px;
+}
+
+.section-label {
+    font-size: 13px;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+}
+
+.project-intro h2 {
+    font-family: 'Lora', serif;
+
+    font-size: 60px;
+    font-weight: 600;
+
+    color: #681F27;
+
+    margin-bottom: 10px;
+}
+
+.intro-description {
+    
+    max-width: 800px;
+}
+
+
+.intro-description p {
+    font-family: 'Lora', serif;
+
+    font-size: 13px;
+    line-height: 1.45;
+
+    margin-bottom: 10px;
+
+    color: #342B28;
+}
+
+
+/* =========================
+   COMMON SECTION HEADING
+========================= */
+
+.subheading {
+    font-family: 'Poppins', sans-serif;
+
+    font-size: 14px;
+    font-weight: 500;
+
+    letter-spacing: 1px;
+
+    margin-bottom: 25px;
+    margin-top: 30px;
+
+    color: #302321;
+}
+
+
+/* =========================
+   MOODBOARD SECTION
+========================= */
+
+.moodboard-section {
+    margin-bottom: 25px;
+    margin-left: 25px;
+}
+
+
+/* MOODBOARD GRID */
+
+.moodboard-grid {
+
+    max-width: 800px;
+
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    grid-template-rows: repeat(2, 190px);
+
+    gap: 0;
+
+    position: relative;
+
+    padding: 5px 15px 5px 0;
+
+}
+
+
+/* MOODBOARD IMAGES */
+
+.mood {
+    overflow: hidden;
+    min-width: 0;
+    min-height: 0;
+}
+
+.mood img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+}
+
+
+/* INDIVIDUAL MOODBOARD POSITIONS */
+
+.tea {
+    grid-column: 1;
+    grid-row: 1;
+    margin-top: 0px;
+}
+
+.flowers {
+    grid-column: 2;
+    grid-row: 1;
+    margin-top: 0;
+}
+
+.leaves {
+    grid-column: 3;
+    grid-row: 1;
+    margin-top: 55px;
+}
+
+.temple {
+    grid-column: 4;
+    grid-row: 1 / 3;
+    margin-top: 100px;
+    height: 245px;
+}
+
+.food {
+    grid-column: 1;
+    grid-row: 2;
+    margin-top: 10px;
+}
+
+.cafe {
+    grid-column: 2;
+    grid-row: 2;
+    margin-top: -15px;
+    height: 235px;
+}
+
+.bananas {
+    grid-column: 3;
+    grid-row: 2;
+    margin-top: -5px;
+    height: 215px;
+}
+
+
+/* NO SHADOW OR HOVER ON MOODBOARD */
+
+.mood,
+.mood img {
+    box-shadow: none;
+    transition: none;
+}
+
+
+/* COLOUR PALETTE */
+
+.colour-palette {
+    position: absolute;
+
+    right: -3px;
+    top: 110px;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 5px;
+
+    z-index: 2;
+}
+
+.colour-palette span {
+    width: 36px;
+    height: 36px;
+
+    border-radius: 50%;
+    border: 1px solid #f7ead8;
+}
+
+.pink {
+    background-color: #D62B70;
+}
+
+.blue {
+    background-color: #398DCB;
+}
+
+.green {
+    background-color: #9ED51B;
+}
+
+.yellow {
+    background-color: #F5A000;
+}
+
+.red {
+    background-color: #E62D1C;
+}
+
+
+/* =========================
+   FINAL OUTCOME SECTION
+========================= */
+
+.final-section {
+    margin-top: 25px;
+    margin-left: 25px;
+}
+
+
+/* FINAL OUTCOME GRID */
+
+.outcome-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 13px;
+
+    width: 100%;
+
+    max-width: 1300px;
+
+    margin: 0 auto;
+
+    align-items: stretch;
+
+}
+
+
+/* =========================
+   FINAL OUTCOME BOXES ONLY
+========================= */
+
+.outcome-card {
+
+    background-color: #E8E4DA;
+
+    padding: 0;
+
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    min-width: 0;
+
+    /* SHADOW ONLY ON FINAL OUTCOME BOXES */
+
+    box-shadow: 0px 4px 13px rgba(50, 35, 25, 0.13);
+
+    transition: transform 0.35s ease,
+                box-shadow 0.35s ease;
+}
+
+
+/* HOVER ONLY ON FINAL OUTCOME BOXES */
+
+.outcome-card:hover {
+
+    transform: translateY(-6px);
+
+    box-shadow: 0px 10px 22px rgba(50, 35, 25, 0.23);
+
+}
+
+
+/* FINAL OUTCOME IMAGES */
+
+.outcome-card img {
+
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+
+    border-radius: 7px;
+
+    /* NO INDIVIDUAL IMAGE SHADOW */
+
+    box-shadow: none;
+    filter: none;
+
+    transition: transform 0.4s ease;
+
+}
+
+
+/* IMAGE HOVER WITHIN FINAL OUTCOME BOXES */
+
+.outcome-card:hover img {
+    transform: scale(1.025);
+}
+
+
+/* =========================
+   DIFFERENT IMAGE SIZES
+========================= */
+
+
+/* FIRST FULL WIDTH IMAGE */
+.outcome-wide {
+    grid-column: span 3;
+    aspect-ratio: 2.65 / 1;
+}
+
+.outcome-wide img {
+    object-fit: cover;
+    object-position: center bottom;
+}
+
+
+/* NORMAL INDIVIDUAL IMAGES */
+
+.outcome-card:not(.outcome-wide):not(.outcome-double):not(.outcome-map) {
+
+    aspect-ratio: 1 / 1;
+
+}
+
+
+/* DOUBLE WIDTH IMAGE */
+
+.outcome-double {
+
+    grid-column: span 2;
+
+    aspect-ratio: 2.15 / 1;
+
+}
+
+
+/* BACK SIDE MAP */
+
+.outcome-map {
+
+    grid-column: span 3;
+
+    aspect-ratio: 3.5 / 1;
+
+}
+
+
+/* =========================
+   SCROLL REVEAL ANIMATION
+========================= */
+
+@supports (animation-timeline: view()) {
+
+    .reveal {
+
+        animation: revealContent linear both;
+
+        animation-timeline: view();
+
+        animation-range: entry 0% entry 75%;
+
+    }
+
+}
+
+
+/* REVEAL KEYFRAMES */
+
+@keyframes revealContent {
+
+    from {
+
+        clip-path: inset(0 0 100% 0);
+
+        translate: 0 35px;
+
+    }
+
+    to {
+
+        clip-path: inset(0 0 0 0);
+
+        translate: 0 0;
+
+    }
+
+}
+
+
+/* =========================
+   TABLET RESPONSIVENESS
+========================= */
+
+@media (max-width: 850px) {
+
+    .page-header h1 {
+        font-size: 32px;
+    }
+
+    .moodboard-grid {
+        max-width: 580px;
+        grid-template-rows: repeat(2, 155px);
+    }
+
+    .temple {
+        height: 205px;
+    }
+
+    .cafe {
+        height: 195px;
+    }
+
+    .bananas {
+        height: 180px;
+    }
+
+    .outcome-grid {
+        gap: 10px;
+    }
+
+}
+
+
+/* =========================
+   MOBILE RESPONSIVENESS
+========================= */
+
+@media (max-width: 550px) {
+
+    .page-header {
+        padding: 40px 7%;
+        min-height: 160px;
+    }
+
+    .page-header h1 {
+        font-size: 27px;
+    }
+
+    .header-label {
+        font-size: 9px;
+    }
+
+    .main-section {
+        padding: 35px 6% 60px;
+    }
+
+    .project-intro h2 {
+        font-size: 23px;
+    }
+
+    .intro-description p {
+        font-size: 10px;
+    }
+
+    .project-intro {
+        margin-bottom: 40px;
+    }
+
+    .moodboard-section {
+        margin-bottom: 50px;
+    }
+
+    .moodboard-grid {
+        grid-template-rows: repeat(2, 115px);
+        padding-right: 10px;
+    }
+
+    .colour-palette {
+        right: -8px;
+        top: 70px;
+        gap: 3px;
+    }
+
+    .colour-palette span {
+        width: 23px;
+        height: 23px;
+    }
+
+    .temple {
+        margin-top: 65px;
+        height: 155px;
+    }
+
+    .cafe {
+        margin-top: -10px;
+        height: 145px;
+    }
+
+    .bananas {
+        height: 140px;
+    }
+
+    .leaves {
+        margin-top: 35px;
+    }
+
+    .outcome-grid {
+        gap: 8px;
+    }
+
+    .outcome-card {
+        padding: 5px;
+        border-radius: 9px;
+    }
+
+    .outcome-card img {
+        border-radius: 5px;
+    }
+
+    .outcome-wide {
+        aspect-ratio: 2 / 1;
+    }
+
+    .outcome-double {
+        aspect-ratio: 2 / 1;
+    }
+
+    .outcome-map {
+        aspect-ratio: 2.5 / 1;
+    }
+
+}
+
+
+/* =========================
+   ACCESSIBILITY
+========================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+}

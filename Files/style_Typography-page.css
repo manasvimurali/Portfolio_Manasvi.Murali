@@ -1,0 +1,339 @@
+
+/* =========================
+   GENERAL RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #D9F0FF;
+    font-family: 'Poppins', sans-serif;
+    color: #1E223D;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.page-header {
+    background-color: #1E223D;
+    color: white;
+
+    padding: 55px 6% 50px;
+    min-height: 220px;
+}
+
+.header-label {
+    font-size: 15px;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+    font-weight: 300;
+}
+
+.page-header h1 {
+    font-family: 'Lora', serif;
+    font-size: 38px;
+    font-weight: 600;
+}
+
+
+/* =========================
+   MAIN SECTION
+========================= */
+
+.main-section {
+    background-color: #D9F0FF;
+
+    padding: 65px 6% 100px;
+
+    min-height: 100vh;
+}
+
+
+/* =========================
+   SECTION HEADING
+========================= */
+
+.section-heading {
+    margin-bottom: 65px;
+}
+
+.section-label {
+    font-size: 18px;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+.section-heading h2 {
+    font-family: 'Lora', serif;
+    font-size: 60px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.section-description {
+    font-size: 13px;
+    line-height: 1.7;
+    max-width: 430px;
+    color: #41485C;
+}
+
+
+/* =========================
+   POSTER GRID
+========================= */
+
+.poster-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 35px 28px;
+
+    max-width: 1150px;
+    margin: auto;
+}
+
+
+/* =========================
+   OUTER WHITE BOXES
+========================= */
+
+.poster-card {
+    background-color: white;
+
+    padding: 12px;
+
+    border-radius: 13px;
+
+    min-width: 0;
+
+    /* Shadow ONLY on the outer container */
+    box-shadow: 0px 5px 18px rgba(30, 34, 61, 0.12);
+
+    transition: transform 0.35s ease,
+                box-shadow 0.35s ease;
+}
+
+
+/* INDIVIDUAL BOX HOVER */
+
+.poster-card:hover {
+    transform: translateY(-8px);
+
+    box-shadow: 0px 12px 25px rgba(30, 34, 61, 0.22);
+}
+
+
+/* =========================
+   POSTER IMAGE CONTAINER
+========================= */
+
+.poster-image {
+    width: 100%;
+
+    aspect-ratio: 0.78 / 1;
+
+    overflow: hidden;
+
+    border-radius: 9px;
+
+    background-color: #F5F5F5;
+
+    /* No shadow on image container */
+    box-shadow: none;
+}
+
+
+/* POSTER IMAGE */
+
+.poster-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+
+    display: block;
+
+    /* No image shadow */
+    box-shadow: none;
+    filter: none;
+
+    transition: transform 0.4s ease;
+}
+
+
+/* IMAGE HOVER */
+
+.poster-card:hover .poster-image img {
+    transform: scale(1.035);
+}
+
+
+/* =========================
+   POSTER INFORMATION
+========================= */
+
+.poster-info {
+    padding: 10px 3px 4px;
+}
+
+.poster-category {
+    font-size: 11px;
+
+    color: #777B87;
+
+    letter-spacing: 0.3px;
+
+    margin-bottom: 2px;
+}
+
+.poster-info h3 {
+    font-family: 'Lora', serif;
+
+    font-size: 13px;
+    font-weight: 500;
+
+    color: #1E223D;
+}
+
+
+/* =========================
+   SCROLL REVEAL ANIMATION
+========================= */
+
+@supports (animation-timeline: view()) {
+
+    .poster-card {
+        animation: revealCard linear both;
+
+        animation-timeline: view();
+
+        animation-range: entry 0% entry 75%;
+    }
+
+    .section-heading {
+        animation: revealHeading linear both;
+
+        animation-timeline: view();
+
+        animation-range: entry 0% entry 80%;
+    }
+
+}
+
+
+/* CARD REVEAL KEYFRAMES */
+
+@keyframes revealCard {
+
+    from {
+        clip-path: inset(0 0 100% 0);
+        translate: 0 35px;
+    }
+
+    to {
+        clip-path: inset(0 0 0 0);
+        translate: 0 0;
+    }
+
+}
+
+
+/* HEADING REVEAL KEYFRAMES */
+
+@keyframes revealHeading {
+
+    from {
+        clip-path: inset(0 0 100% 0);
+        translate: 0 25px;
+    }
+
+    to {
+        clip-path: inset(0 0 0 0);
+        translate: 0 0;
+    }
+
+}
+
+
+/* =========================
+   TABLET RESPONSIVENESS
+========================= */
+
+@media (max-width: 850px) {
+
+    .poster-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+
+    .page-header h1 {
+        font-size: 32px;
+    }
+
+}
+
+
+/* =========================
+   MOBILE RESPONSIVENESS
+========================= */
+
+@media (max-width: 550px) {
+
+    .page-header {
+        padding: 40px 7%;
+        min-height: 180px;
+    }
+
+    .page-header h1 {
+        font-size: 27px;
+    }
+
+    .main-section {
+        padding: 45px 6% 70px;
+    }
+
+    .section-heading {
+        margin-bottom: 35px;
+    }
+
+    .section-heading h2 {
+        font-size: 25px;
+    }
+
+    .poster-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px 14px;
+    }
+
+    .poster-card {
+        padding: 8px;
+    }
+
+    .poster-info h3 {
+        font-size: 11px;
+    }
+
+}
+
+
+/* =========================
+   ACCESSIBILITY
+========================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+}
